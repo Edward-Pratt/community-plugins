@@ -59,17 +59,20 @@ body:
         - battery-widget
         - bazaarsearch
         - beeminder
+        - beszel-desktop
         - better-clock
         - binance
         - bitdjinn
         - bloom
         - bookmarks
+        - caffeinate-plus
         - calculator
         - calculator-plus
         - calibre
         - case-convert
         - cat
         - cc-usage
+        - ccf-deadlines
         - charge-mode
         - cider
         - claude-cockpit
@@ -79,6 +82,7 @@ body:
         - claudecode
         - clearclock
         - cmd-runner
+        - cmf-buds
         - codexbar-meter
         - color_picker
         - competitive-programming-contest-tracker
@@ -88,6 +92,7 @@ body:
         - crashes
         - currency-exchange
         - cursor
+        - cursor-effects
         - custom-shortcut
         - cutemonitor-ups
         - daily-wallpaper
@@ -95,6 +100,7 @@ body:
         - deepseek_usage
         - default-apps
         - desktop-launcher
+        - desktop-lyrics
         - discord-voice
         - dnf-updater
         - dns-switcher
@@ -109,6 +115,7 @@ body:
         - file-search
         - flatpak-bg
         - game-launcher
+        - gamepad-display
         - gamer-mode
         - geoip-monitor
         - git_companion
@@ -150,6 +157,7 @@ body:
         - jetbrains-provider
         - k8s-status
         - keybind-cheatsheet
+        - keyboard
         - keyboard-state
         - keychron-battery
         - keymap
@@ -165,6 +173,7 @@ body:
         - lid-guard
         - link-ip-monitor
         - llamanager
+        - localcheck
         - localsend
         - localsend-plus
         - logonbox
@@ -177,7 +186,9 @@ body:
         - mango-displays
         - mango_layouts
         - mangowm-keymode
+        - mathsym
         - mawaqit
+        - media-downloader
         - media-island
         - media-lyrics
         - media-player-icon
@@ -188,6 +199,7 @@ body:
         - mini-docker
         - misr-quran-radio
         - modernclock
+        - monkeytype-activity
         - mullvad
         - murattal
         - mx-control
@@ -241,9 +253,11 @@ body:
         - palette-creator
         - palettes
         - pass
+        - passwordless-sudo
         - performance-plus
         - phone-connect
         - phone-operate
+        - ping-monitor
         - pixel-buds
         - pixel-shift
         - plugin-hub
@@ -276,6 +290,9 @@ body:
         - reading-list
         - region-recorder
         - remmina
+        - resurrect
+        - retro-hdd-led
+        - rog-control
         - rss-feeds
         - rss-notifier
         - ruh-vpn
@@ -283,6 +300,7 @@ body:
         - run-path
         - saved-desktop-widgets
         - screen-capture
+        - screen-control
         - screen-mirror
         - screen-time
         - screen-toolkit
@@ -294,8 +312,10 @@ body:
         - shell-command
         - shelly
         - shift
+        - shipyard
         - shloka
         - sing-box-status
+        - sleep_timer
         - social-block
         - sonolith
         - sony_headphones
@@ -304,6 +324,7 @@ body:
         - speedtest-meter
         - split-reset
         - spotify
+        - spotify-ambient
         - spotify-lyrics
         - spotify-media
         - ssh-launcher
@@ -336,6 +357,7 @@ body:
         - todoist-manager
         - token-monitor
         - topgrade-wrapper
+        - tuxedo-control-center
         - typer
         - typing-stats
         - udiskie
@@ -344,6 +366,8 @@ body:
         - umami
         - umbriel-displays
         - umbriel-monitor-control
+        - umbriel-scratchpad
+        - umbriel-settings
         - umbriel-submap
         - undershell
         - upbeat

@@ -51,8 +51,8 @@ tags = ["wallpaper", "desktop", "bar", "panel", "service"]
 [[plugin]]
 id = "joshuaslate/shelly"
 name = "Shelly"
-version = "2.0.0"
-updated_at = 1785532712
+version = "2.0.1"
+updated_at = 1795439305
 added_at = 1784084148
 author = "joshuaslate"
 license = "MIT"
@@ -169,15 +169,21 @@ rev = "90815dea99d51482d34c15dabc7c4f8f513be344"
 [[plugin]]
 id = "nightwatch75/todo"
 name = "To Do"
-version = "1.2.2"
-updated_at = 1790597329
+version = "1.3.0"
+updated_at = 1794963350
 added_at = 1784158920
 author = "nightwatch75"
 license = "MIT"
 icon = "checklist"
 description = "A prioritised task list with a bar widget and editable panel."
-plugin_api = 28
+plugin_api = 42
 tags = ["bar", "panel", "productivity"]
+
+[[plugin.release]]
+plugin_api = 28
+version = "1.2.2"
+updated_at = 1790597329
+rev = "eca890074383d5d71400ac45f3049c37bf28c59c"
 
 [[plugin.release]]
 plugin_api = 15
@@ -338,8 +344,8 @@ rev = "203aaef232cb47ba37c9b32af82f27225ea1916e"
 [[plugin]]
 id = "h465855hgg/lyrics"
 name = "Lyrics"
-version = "1.7.1"
-updated_at = 1794318042
+version = "1.8.0"
+updated_at = 1795127583
 added_at = 1784238037
 author = "h465855hgg"
 license = "MIT"
@@ -511,8 +517,8 @@ rev = "378127963fc2febcaaa1f99b6e3672f10bc0e769"
 [[plugin]]
 id = "ycf/mawaqit"
 name = "Mawaqit"
-version = "1.3.8"
-updated_at = 1792983494
+version = "1.4.0"
+updated_at = 1794782513
 added_at = 1784594730
 author = "ycf-anon"
 license = "MIT"
@@ -530,15 +536,21 @@ rev = "5a5a0d171b87f8ceb18409a07a782b7c5874393c"
 [[plugin]]
 id = "dotnetrob/cat"
 name = "Cat"
-version = "1.3.0"
-updated_at = 1791604745
+version = "1.4.0"
+updated_at = 1794782627
 added_at = 1784595702
 author = "DotNetRob"
 license = "MIT"
 icon = "paw"
 description = "An animated running cat bar widget whose speed reflects CPU usage."
-plugin_api = 12
+plugin_api = 52
 tags = ["bar", "animation", "system", "fun"]
+
+[[plugin.release]]
+plugin_api = 12
+version = "1.3.0"
+updated_at = 1791604745
+rev = "01e79890da1c2f5fab194f3614dd2709afeeed7b"
 
 [[plugin.release]]
 plugin_api = 3
@@ -606,8 +618,8 @@ rev = "7cc2a499e6d90b4f756a606bfaf38f014a465956"
 [[plugin]]
 id = "gustav0ar/drive-health"
 name = "Drive Health"
-version = "1.2.9"
-updated_at = 1792983494
+version = "1.2.10"
+updated_at = 1795308552
 added_at = 1784646878
 author = "Drive Health contributors"
 license = "MIT"
@@ -1002,8 +1014,8 @@ tags = ["launcher", "network", "utility", "development"]
 [[plugin]]
 id = "dunarand/bookmarks"
 name = "Bookmarks"
-version = "1.4.1"
-updated_at = 1792983494
+version = "1.4.2"
+updated_at = 1795567654
 added_at = 1785350683
 author = "dunarand"
 license = "MIT"
@@ -1073,15 +1085,21 @@ tags = ["bar", "music"]
 [[plugin]]
 id = "nomadcxx/gamer-mode"
 name = "Gamer Mode"
-version = "0.7.1"
-updated_at = 1792983494
+version = "0.7.2"
+updated_at = 1795209385
 added_at = 1785465141
 author = "Nomadcxx"
 license = "MIT"
 icon = "device-gamepad-2"
 description = "Live CPU/RAM/GPU metrics and a one-click gamer mode that suspends and restores background resource hogs."
-plugin_api = 43
+plugin_api = 46
 tags = ["bar", "panel", "service", "gaming", "system", "hardware"]
+
+[[plugin.release]]
+plugin_api = 43
+version = "0.7.1"
+updated_at = 1792983494
+rev = "bbf33787769a5c93ba02a8d17bd5faac43c4f9ba"
 
 [[plugin.release]]
 plugin_api = 19
@@ -1283,8 +1301,8 @@ rev = "b78a83b2b9923be34f24cbc20a9a5531ebdf37c5"
 [[plugin]]
 id = "alexander/screen-toolkit"
 name = "Screen Toolkit"
-version = "2.1.0"
-updated_at = 1793025654
+version = "2.1.1"
+updated_at = 1795735111
 added_at = 1785759728
 author = "alexander"
 license = "MIT"
@@ -1333,15 +1351,21 @@ rev = "8aa75342f304aac8b3b4fd43a71c029354a450c6"
 [[plugin]]
 id = "ezequiel/mango_layouts"
 name = "Mango Layouts"
-version = "1.0.1"
-updated_at = 1792682998
+version = "2.0.0"
+updated_at = 1794848066
 added_at = 1785788249
 author = "ezequiel"
 license = "MIT"
 icon = "layout-filled"
 description = "Layout switcher for MangoWC"
-plugin_api = 14
+plugin_api = 24
 tags = ["bar", "panel", "mangowc", "utility"]
+
+[[plugin.release]]
+plugin_api = 14
+version = "1.0.1"
+updated_at = 1792682998
+rev = "cdc24dae9661c0378615fdf31bc0cd6622cbfe95"
 
 [[plugin]]
 id = "maddingo/hypr-layout-switcher"
@@ -1391,8 +1415,8 @@ rev = "1a08a98c4e819a560232c1ae81e34a01aa4d2d88"
 [[plugin]]
 id = "aristides/udiskie"
 name = "Udiskie Manager"
-version = "0.1.1"
-updated_at = 1792983494
+version = "0.1.2"
+updated_at = 1794847692
 added_at = 1785967095
 author = "aristides"
 license = "MIT"
@@ -1556,8 +1580,8 @@ rev = "0101cc079c1c3bbe388e74593055c26eb0c84342"
 [[plugin]]
 id = "davemhammer/tailscale"
 name = "Tailscale"
-version = "1.1.2"
-updated_at = 1792983494
+version = "1.1.3"
+updated_at = 1795567322
 added_at = 1786234935
 author = "davemhammer"
 license = "MIT"
@@ -1835,8 +1859,8 @@ rev = "8bf825d5dce2ba8548b36e597f5b450984c95452"
 [[plugin]]
 id = "felipeartur/ai-usagebar"
 name = "AI Usage"
-version = "2.13.1"
-updated_at = 1793926399
+version = "2.16.1"
+updated_at = 1794963443
 added_at = 1786903781
 author = "felipeartur"
 license = "MIT"
@@ -1904,8 +1928,8 @@ rev = "ea9e1016be3348d6b8517ad164ed6b334f200bdc"
 [[plugin]]
 id = "tordex/system-updater"
 name = "System Updates Manager"
-version = "2.1.1"
-updated_at = 1792983494
+version = "2.1.2"
+updated_at = 1795567487
 added_at = 1786923801
 author = "tordex"
 license = "MIT"
@@ -1923,8 +1947,8 @@ rev = "b2ee06f7a78dd6fa216e23b381b92132d3066585"
 [[plugin]]
 id = "tphilippot/git_companion"
 name = "Git Companion"
-version = "2.0.0"
-updated_at = 1794624593
+version = "2.1.0"
+updated_at = 1794846468
 added_at = 1786925440
 author = "thomas-philippot"
 license = "MIT"
@@ -1948,8 +1972,8 @@ rev = "2ca4148d6365b2f1226917407d1c6db26c3f469a"
 [[plugin]]
 id = "piero-93/battery-power-management"
 name = "Battery & Power Management"
-version = "1.0.1"
-updated_at = 1792983494
+version = "1.1.0"
+updated_at = 1795207982
 added_at = 1786969595
 author = "piero-93"
 license = "GPL-3.0"
@@ -2018,8 +2042,8 @@ rev = "45757b8932bfe2362aa818705d81d0e2e9c23f0b"
 [[plugin]]
 id = "dragged/cider"
 name = "Cider"
-version = "1.11.2"
-updated_at = 1792983494
+version = "1.12.1"
+updated_at = 1795439419
 added_at = 1787148354
 author = "dragged"
 license = "MIT"
@@ -2146,8 +2170,8 @@ tags = ["shortcut", "utility"]
 [[plugin]]
 id = "tmelik/system-monitor"
 name = "System Monitor"
-version = "1.5.3"
-updated_at = 1792983494
+version = "1.5.4"
+updated_at = 1794847959
 added_at = 1787614505
 author = "TMelik"
 license = "GPL-3.0-only"
@@ -2267,8 +2291,8 @@ tags = ["bar", "media", "music", "hyprland"]
 [[plugin]]
 id = "harveywuk/airpods"
 name = "AirPods"
-version = "1.0.0"
-updated_at = 1787781769
+version = "1.0.1"
+updated_at = 1795567709
 added_at = 1787781769
 author = "harveywuk"
 license = "MIT"
@@ -2427,8 +2451,8 @@ tags = ["panel", "utility"]
 [[plugin]]
 id = "linux-fertxo/hyprland-visual-editor"
 name = "Hyprland Visual Editor"
-version = "2.0.4"
-updated_at = 1793842599
+version = "2.0.5"
+updated_at = 1794867493
 added_at = 1788117624
 author = "XimoCP (v4 original) + Hermy & linux-fertxo (v5 Luau port)"
 license = "MIT"
@@ -2472,8 +2496,8 @@ rev = "e4c67712a28e754ed5d399aabd09438073bc2b1e"
 [[plugin]]
 id = "notfinaldev/web-search"
 name = "Web Search"
-version = "1.4.1"
-updated_at = 1791921263
+version = "1.4.2"
+updated_at = 1794782579
 added_at = 1788121066
 author = "notfinaldev"
 license = "MIT"
@@ -2557,8 +2581,8 @@ tags = ["desktop", "utility"]
 [[plugin]]
 id = "aabidk20/yt-music"
 name = "YouTube Music"
-version = "0.4.4"
-updated_at = 1793800177
+version = "0.4.5"
+updated_at = 1794868674
 added_at = 1788315521
 author = "Aabid"
 license = "MIT"
@@ -2601,8 +2625,8 @@ tags = ["wallpaper"]
 [[plugin]]
 id = "nirvam/bitdjinn"
 name = "BitDjinn"
-version = "1.0.1"
-updated_at = 1792983494
+version = "1.0.2"
+updated_at = 1795622345
 added_at = 1788317224
 author = "nirvam"
 license = "MIT"
@@ -2639,15 +2663,21 @@ rev = "c1e115ff7ea0cc0fbfee3a1161409bde004f6374"
 [[plugin]]
 id = "tranzem/media-lyrics"
 name = "Media Lyrics"
-version = "1.0.1"
-updated_at = 1794404251
+version = "1.1.0"
+updated_at = 1795439277
 added_at = 1788381228
 author = "tranzem"
 license = "MIT"
 icon = "music"
 description = "Synced lyrics panel and desktop widget: karaoke carousel, seekable progress, audio-reactive chip. Needs busctl + curl."
-plugin_api = 43
+plugin_api = 51
 tags = ["media", "music", "panel", "service", "desktop"]
+
+[[plugin.release]]
+plugin_api = 43
+version = "1.0.2"
+updated_at = 1794963400
+rev = "ff5f224685a5d94202d861f60a1a112308188a02"
 
 [[plugin.release]]
 plugin_api = 30
@@ -2753,8 +2783,8 @@ rev = "ccf105664ca887d51252abf17d7fe031867f13fe"
 [[plugin]]
 id = "osp54/oppo-pods"
 name = "OPPO Pods"
-version = "1.1.0"
-updated_at = 1794005513
+version = "1.1.1"
+updated_at = 1794928856
 added_at = 1788624565
 author = "osp54"
 license = "MIT"
@@ -2931,8 +2961,8 @@ rev = "3c34ca17b964f1fcd25b1b0cf964968c31c6a69d"
 [[plugin]]
 id = "andrewdems/vpn-manager"
 name = "VPN Manager"
-version = "1.0.1"
-updated_at = 1792983494
+version = "1.1.1"
+updated_at = 1795439383
 added_at = 1788789884
 author = "andrewdems"
 license = "MIT"
@@ -3108,8 +3138,8 @@ rev = "7b1754a22ce76a92edb98fd498ad40aa4a0a3371"
 [[plugin]]
 id = "nightwatch75/claude-cockpit"
 name = "Claude Cockpit"
-version = "1.3.0"
-updated_at = 1793975929
+version = "1.4.0"
+updated_at = 1794845081
 added_at = 1789089483
 author = "nightwatch75"
 license = "MIT"
@@ -3190,8 +3220,8 @@ rev = "8291ec1fe6f35a4e2a37f6d88254b87800ede10f"
 [[plugin]]
 id = "samuelskovbakke/calculator-plus"
 name = "Calculator Plus"
-version = "1.0.2"
-updated_at = 1792983494
+version = "1.1.0"
+updated_at = 1794845775
 added_at = 1789149960
 author = "samuelskovbakke"
 license = "MIT"
@@ -3438,8 +3468,8 @@ tags = ["ai", "wallpaper", "desktop"]
 [[plugin]]
 id = "nilsonlinux/world-radio"
 name = "World Radio"
-version = "1.2.3"
-updated_at = 1794264677
+version = "1.3.0"
+updated_at = 1795308583
 added_at = 1789561212
 author = "Nilsonlinux"
 license = "MIT"
@@ -3719,8 +3749,8 @@ rev = "3c9bc784022a498804ec6e1371cd2caa06b8d846"
 [[plugin]]
 id = "hy4ri/herdr"
 name = "Herdr"
-version = "1.2.1"
-updated_at = 1793478890
+version = "1.3.0"
+updated_at = 1795623206
 added_at = 1790164461
 author = "Hy4ri"
 license = "MIT"
@@ -3763,8 +3793,8 @@ rev = "40981ac86b563c79932b24b51ec98f4a53f905f3"
 [[plugin]]
 id = "vn1k/cursor"
 name = "Cursor"
-version = "1.0.8"
-updated_at = 1792983494
+version = "1.0.9"
+updated_at = 1795622085
 added_at = 1790164936
 author = "Vn1k"
 license = "MIT"
@@ -3973,8 +4003,8 @@ tags = ["system", "utility"]
 [[plugin]]
 id = "gamaraan/mx-control"
 name = "MX Control"
-version = "0.2.3"
-updated_at = 1792499677
+version = "0.2.5"
+updated_at = 1794925659
 added_at = 1790468021
 author = "gamaraan"
 license = "GPL-2.0-or-later"
@@ -4037,8 +4067,8 @@ rev = "fde41e5882c45b93defb3be06ec751b3e0ed369a"
 [[plugin]]
 id = "zumik3-del/opencode-go-usage"
 name = "Opencode Go Usage"
-version = "1.2.1"
-updated_at = 1792983494
+version = "1.2.2"
+updated_at = 1795567558
 added_at = 1790732739
 author = "zumik3-del"
 license = "MIT"
@@ -4126,8 +4156,8 @@ rev = "3f019fa7ee8e618d8949f397e7e17bc0888db96b"
 [[plugin]]
 id = "lfdominguez/claude-sessions"
 name = "Claude Sessions"
-version = "1.7.0"
-updated_at = 1793887975
+version = "1.7.1"
+updated_at = 1795622039
 added_at = 1790894453
 author = "lfdominguez"
 license = "MIT"
@@ -4254,15 +4284,21 @@ rev = "c522eaa54be5282bea38ae9d9932e1d8c25e68ca"
 [[plugin]]
 id = "pulser/hover-widgets"
 name = "Hover Widgets"
-version = "1.13.0"
-updated_at = 1791205936
+version = "1.13.1"
+updated_at = 1795209452
 added_at = 1791205936
 author = "pulser"
 license = "MIT"
 icon = "layout-navbar"
 description = "Nine compact bar widgets with hover expansion: clock, volume, media, active window and system monitors."
-plugin_api = 32
+plugin_api = 46
 tags = ["bar", "clock", "audio", "media", "system", "network", "utility"]
+
+[[plugin.release]]
+plugin_api = 32
+version = "1.13.0"
+updated_at = 1791205936
+rev = "bc8342269405bef8f67d083e42b2868296bf04dd"
 
 [[plugin]]
 id = "tausif/ncs-visualizer"
@@ -4319,8 +4355,8 @@ rev = "961cf85442258251a6f5d16933f2f07eda0ccdca"
 [[plugin]]
 id = "ayagmar/headroom"
 name = "Headroom"
-version = "0.3.0"
-updated_at = 1794452731
+version = "0.3.2"
+updated_at = 1795308607
 added_at = 1791375801
 author = "ayagmar"
 license = "MIT"
@@ -4683,8 +4719,8 @@ tags = ["bar"]
 [[plugin]]
 id = "finoo125/pixel-buds"
 name = "Pixel Buds"
-version = "1.0.0"
-updated_at = 1792017197
+version = "1.0.1"
+updated_at = 1795569701
 added_at = 1792017197
 author = "finoo125"
 license = "MIT"
@@ -4843,13 +4879,13 @@ rev = "1abd4500577ac9f20d888456d6b4139fb1d6d802"
 [[plugin]]
 id = "zyrex/nothing-ear"
 name = "Nothing Ear"
-version = "0.3.1"
-updated_at = 1794623177
+version = "0.6.0"
+updated_at = 1795454621
 added_at = 1792534252
 author = "zyrex"
 license = "MIT"
 icon = "headphones"
-description = "Battery, ANC, EQ and mono audio for Nothing/CMF earbuds and CMF Headphone Pro, controlled over Bluetooth."
+description = "Battery, ANC, EQ and custom EQ, spatial audio and codec for Nothing/CMF earbuds and headphones."
 plugin_api = 43
 tags = ["audio", "bar", "panel", "desktop", "service", "hardware", "indicator"]
 
@@ -4983,8 +5019,8 @@ rev = "10d1b045312061c69118ace4891559982a72f634"
 [[plugin]]
 id = "yusuferdemyamali/quickask"
 name = "QuickAsk"
-version = "0.3.0"
-updated_at = 1793189053
+version = "0.3.1"
+updated_at = 1795439520
 added_at = 1792773244
 author = "yusuferdemyamali"
 license = "MIT"
@@ -5117,15 +5153,21 @@ rev = "7425de59ced15f4da3c2f2217250a642f889f47e"
 [[plugin]]
 id = "snowballons/todoist-manager"
 name = "Todoist Manager"
-version = "1.1.1"
-updated_at = 1792983494
+version = "1.3.0"
+updated_at = 1795622367
 added_at = 1792938235
 author = "snowballons"
 license = "MIT"
 icon = "checklist"
 description = "Todoist tasks in Noctalia"
-plugin_api = 43
+plugin_api = 47
 tags = ["productivity", "panel", "launcher", "bar"]
+
+[[plugin.release]]
+plugin_api = 43
+version = "1.1.1"
+updated_at = 1792983494
+rev = "bbf33787769a5c93ba02a8d17bd5faac43c4f9ba"
 
 [[plugin.release]]
 plugin_api = 33
@@ -5187,15 +5229,21 @@ tags = ["bar", "panel", "service", "privacy", "utility"]
 [[plugin]]
 id = "0rgl/localsend-plus"
 name = "LocalSend Plus"
-version = "1.3.0"
-updated_at = 1793319669
+version = "1.5.0"
+updated_at = 1795567689
 added_at = 1793058341
 author = "0rgl"
 license = "MIT"
 icon = "lock-share"
 description = "Securely send and receive files, folders and clipboard with any LocalSend devices."
-plugin_api = 43
+plugin_api = 56
 tags = ["network", "utility", "bar", "panel", "launcher", "service"]
+
+[[plugin.release]]
+plugin_api = 43
+version = "1.4.0"
+updated_at = 1794963323
+rev = "0f75b06be294eb51574bdb310b80cb415a79a7c6"
 
 [[plugin]]
 id = "ankitkumar/shloka"
@@ -5226,13 +5274,13 @@ tags = ["hyprland", "bar", "panel", "productivity"]
 [[plugin]]
 id = "ishan0121/wallpaper-deck"
 name = "Wallpaper Deck"
-version = "1.3.1"
-updated_at = 1794622746
+version = "1.7.1"
+updated_at = 1795735190
 added_at = 1793071179
 author = "Ishan0121"
 license = "GPL-3.0"
 icon = "cards"
-description = "Wallpaper picker with Wallhaven built-in, MTG-style animated card-deck."
+description = "Wallpaper picker with Wallhaven built-in, MTG-style card-deck, widget profiles, color search, custom themes & more."
 plugin_api = 43
 tags = ["wallpaper", "animation", "theming", "desktop"]
 
@@ -5252,8 +5300,8 @@ tags = ["shortcut", "service", "nixos", "utility"]
 [[plugin]]
 id = "edward/claude-operator"
 name = "Claude Operator"
-version = "0.7.5"
-updated_at = 1793735798
+version = "0.7.6"
+updated_at = 1794782866
 added_at = 1793111940
 author = "edward"
 license = "MIT"
@@ -5265,8 +5313,8 @@ tags = ["ai", "development", "bar", "desktop", "panel", "launcher", "service", "
 [[plugin]]
 id = "dmopp/opnsense-traffic"
 name = "OPNsense Traffic"
-version = "1.0.1"
-updated_at = 1794189524
+version = "1.1.0"
+updated_at = 1794869428
 added_at = 1793112472
 author = "dMopp"
 license = "MIT"
@@ -5336,8 +5384,8 @@ tags = ["hardware", "shortcut", "system", "nixos"]
 [[plugin]]
 id = "dmopp/nixos-updates"
 name = "NixOS Updates"
-version = "1.2.0"
-updated_at = 1794238115
+version = "1.2.3"
+updated_at = 1795567462
 added_at = 1793405161
 author = "dMopp"
 license = "MIT"
@@ -5375,8 +5423,8 @@ tags = ["bar", "panel", "service", "media", "music"]
 [[plugin]]
 id = "faminec/terminal-widgets"
 name = "Terminal Widgets"
-version = "2.2.2"
-updated_at = 1793622740
+version = "2.3.1"
+updated_at = 1795127612
 added_at = 1793546917
 author = "faminec"
 license = "MIT"
@@ -5453,8 +5501,8 @@ tags = ["audio", "bar", "panel", "utility"]
 [[plugin]]
 id = "rylos/usb-manager"
 name = "USB Manager"
-version = "1.0.1"
-updated_at = 1794238228
+version = "1.1.0"
+updated_at = 1795454596
 added_at = 1793635887
 author = "Marco Ziliani"
 license = "MIT"
@@ -5544,15 +5592,15 @@ tags = ["hyprland", "indicator", "bar"]
 [[plugin]]
 id = "lowcache/dropkitty"
 name = "dropkitty"
-version = "0.1.0"
-updated_at = 1793800113
+version = "0.2.1"
+updated_at = 1795439473
 added_at = 1793800113
 author = "lowcache"
 license = "MIT"
 icon = "terminal-2"
-description = "Quake-style drop-down terminal on kitty, with a bar toggle and a finished-command badge."
+description = "Quake-style drop-down terminal on kitty: bar toggle, launcher command runner, finished-command notifications."
 plugin_api = 26
-tags = ["bar", "service", "productivity", "utility", "niri", "hyprland", "sway"]
+tags = ["bar", "service", "launcher", "productivity", "utility", "niri", "hyprland", "sway", "mangowc", "umbriel"]
 
 [[plugin]]
 id = "fr4j4/hyprland-minimize"
@@ -5583,8 +5631,8 @@ tags = ["bar", "panel", "hardware", "gaming"]
 [[plugin]]
 id = "nullflake/youtube-explorer"
 name = "YouTube Explorer"
-version = "1.0.0"
-updated_at = 1793882824
+version = "1.0.1"
+updated_at = 1795441074
 added_at = 1793882824
 author = "nullflake"
 license = "GPL-3.0-only"
@@ -5648,8 +5696,8 @@ tags = ["bar", "panel", "service", "network", "system"]
 [[plugin]]
 id = "demencia89/androidconnect"
 name = "AndroidConnect"
-version = "2.4.1"
-updated_at = 1793976618
+version = "2.4.2"
+updated_at = 1795735206
 added_at = 1793976618
 author = "demencia89"
 license = "GPL-2.0-only"
@@ -5713,8 +5761,8 @@ tags = ["bar", "panel", "service", "shortcut", "network", "privacy"]
 [[plugin]]
 id = "kaler/synced-lyrics"
 name = "Synced Lyrics"
-version = "1.1.4"
-updated_at = 1794666792
+version = "1.1.5"
+updated_at = 1795208034
 added_at = 1794237263
 author = "kaler"
 license = "MIT"
@@ -5739,8 +5787,8 @@ tags = ["clock", "desktop", "time", "theming"]
 [[plugin]]
 id = "faminec/lyrics-carousel"
 name = "Lyrics Carousel"
-version = "2.7.1"
-updated_at = 1794317591
+version = "2.8.1"
+updated_at = 1795208226
 added_at = 1794317591
 author = "faminec"
 license = "MIT"
@@ -5765,8 +5813,8 @@ tags = ["bar", "desktop", "panel", "service", "shortcut", "utility", "wallpaper"
 [[plugin]]
 id = "omerfuyar/screen-time"
 name = "Screen Time"
-version = "1.0.1"
-updated_at = 1794403556
+version = "1.0.2"
+updated_at = 1794924983
 added_at = 1794403556
 author = "omerfuyar"
 license = "MIT"
@@ -5778,21 +5826,21 @@ tags = ["bar", "productivity", "time"]
 [[plugin]]
 id = "omerfuyar/process-manager"
 name = "Process Manager"
-version = "1.1.5"
-updated_at = 1794404408
+version = "1.3.2"
+updated_at = 1795567207
 added_at = 1794404408
 author = "omerfuyar"
 license = "MIT"
 icon = "list-details"
-description = "Find a running app and end it, or force it to end when it does not stop. Grouped by app, with CPU and memory."
+description = "Find a running app and end it, or force it to end. Grouped by app, with CPU and memory, and details for each process."
 plugin_api = 43
 tags = ["bar", "system", "utility"]
 
 [[plugin]]
 id = "omerfuyar/overview"
 name = "Overview"
-version = "1.5.2"
-updated_at = 1794404457
+version = "1.7.0"
+updated_at = 1795567594
 added_at = 1794404457
 author = "omerfuyar"
 license = "MIT"
@@ -5804,8 +5852,8 @@ tags = ["bar", "hyprland", "utility"]
 [[plugin]]
 id = "omerfuyar/plugin-hub"
 name = "Plugin Hub"
-version = "1.2.3"
-updated_at = 1794404478
+version = "1.4.0"
+updated_at = 1795567414
 added_at = 1794404478
 author = "omerfuyar"
 license = "MIT"
@@ -6013,8 +6061,8 @@ tags = ["bar", "panel", "service", "shortcut", "hardware", "utility", "niri", "h
 [[plugin]]
 id = "darulqutni-q/github-contributions-desktop"
 name = "GitHub Contributions"
-version = "1.0.0"
-updated_at = 1794666615
+version = "1.1.0"
+updated_at = 1794925134
 added_at = 1794666615
 author = "DarulQutni-Q"
 license = "MIT"
@@ -6035,3 +6083,315 @@ icon = "network"
 description = "Shows EasyTier mesh VPN status in the bar, with per-peer latency, loss, traffic, routes and connectors in the panel."
 plugin_api = 43
 tags = ["network", "indicator", "bar", "panel"]
+
+[[plugin]]
+id = "fisherman/mathsym"
+name = "Mathsym"
+version = "0.1.0"
+updated_at = 1794783500
+added_at = 1794783500
+author = "fisherman"
+license = "MIT"
+icon = "math-symbols"
+description = "Find math symbols from the launcher by description, code point, LaTeX command or Lean 4 input name"
+plugin_api = 24
+tags = ["productivity", "launcher"]
+
+[[plugin]]
+id = "crsmthw/passwordless-sudo"
+name = "Passwordless Sudo"
+version = "1.0.0"
+updated_at = 1794783566
+added_at = 1794783566
+author = "CrsMthw"
+license = "MIT"
+icon = "shield-lock"
+description = "Temporarily allow sudo without a password, so AI agents can run privileged commands."
+plugin_api = 55
+tags = ["bar", "panel", "shortcut", "service", "ai", "system"]
+
+[[plugin]]
+id = "tylorismusic/gamepad-display"
+name = "Gamepad Display"
+version = "1.3.0"
+updated_at = 1794789855
+added_at = 1794789855
+author = "tylorismusic"
+license = "MIT"
+icon = "device-gamepad-2"
+description = "Live controller button, stick, trigger and D-pad display with battery level and artwork."
+plugin_api = 17
+tags = ["gaming", "hardware", "desktop", "indicator"]
+
+[[plugin]]
+id = "genuinemoron/rog-control"
+name = "ROG Control"
+version = "1.0.0"
+updated_at = 1794844331
+added_at = 1794844331
+author = "GenuineMoron"
+license = "MIT"
+icon = "gauge"
+description = "Performance modes, charge limit, graphics mode, overdrive, fans and lighting for ASUS ROG laptops, via asusd."
+plugin_api = 43
+tags = ["bar", "panel", "service", "shortcut", "hardware", "system"]
+
+[[plugin]]
+id = "faminec/cmf-buds"
+name = "CMF Buds"
+version = "1.1.1"
+updated_at = 1795208165
+added_at = 1794867299
+author = "faminec"
+license = "MIT"
+icon = "headphones"
+description = "Native control for Nothing CMF Buds Pro 2: ANC, EQ, Ultra Bass, case-dial gestures, spatial audio, and more."
+plugin_api = 43
+tags = ["audio", "utility", "bar", "panel", "hardware"]
+
+[[plugin]]
+id = "ishan0121/shipyard"
+name = "Docker & Podman Shipyard"
+version = "1.2.0"
+updated_at = 1795622446
+added_at = 1794868602
+author = "Ishan0121"
+license = "MIT"
+icon = "ship"
+description = "Unified Docker and Podman manager for Wayland: compose stacks, atomic containers, and asset pruning."
+plugin_api = 43
+tags = ["development", "system", "utility", "panel"]
+
+[[plugin]]
+id = "tadomika_ari/localcheck"
+name = "Localcheck"
+version = "0.1.0"
+updated_at = 1794868864
+added_at = 1794868864
+author = "TadomiKa-Ari"
+license = "MIT"
+icon = "file"
+description = "Localcheck"
+plugin_api = 43
+tags = ["network", "utility", "system"]
+
+[[plugin]]
+id = "kryzhh/spotify-ambient"
+name = "Spotify Ambient"
+version = "0.4.2"
+updated_at = 1794869374
+added_at = 1794869374
+author = "kryzhh"
+license = "MIT"
+icon = "brand-spotify"
+description = "Create ambient wallpapers from Spotify artwork and generate matching Noctalia palettes from the original cover art."
+plugin_api = 44
+tags = ["wallpaper", "music", "theming", "media"]
+
+[[plugin]]
+id = "omerfuyar/media-downloader"
+name = "Media Downloader"
+version = "2.1.2"
+updated_at = 1795567072
+added_at = 1794922768
+author = "omerfuyar"
+license = "MIT"
+icon = "download"
+description = "Download video or audio from a link with yt-dlp, and follow the queue and progress from the bar."
+plugin_api = 43
+tags = ["bar", "media", "video", "utility"]
+
+[[plugin]]
+id = "omerfuyar/keyboard"
+name = "Keyboard"
+version = "1.5.0"
+updated_at = 1795028188
+added_at = 1795028188
+author = "omerfuyar"
+license = "MIT"
+icon = "keyboard"
+description = "Switch between your keyboard layouts and fcitx5 input methods, such as Hangul, from one list."
+plugin_api = 43
+tags = ["bar", "hyprland", "language"]
+
+[[plugin]]
+id = "dmopp/retro-hdd-led"
+name = "Retro HDD LED"
+version = "1.0.0"
+updated_at = 1795096952
+added_at = 1795096952
+author = "dMopp"
+license = "MIT"
+icon = "server"
+description = "A small bar LED that blinks while your disks read or write, like the HDD light on old PC cases."
+plugin_api = 31
+tags = ["bar", "indicator", "hardware", "system", "fun"]
+
+[[plugin]]
+id = "samxu29/umbriel-scratchpad"
+name = "Umbriel Scratchpad"
+version = "0.5.0"
+updated_at = 1795309127
+added_at = 1795309127
+author = "samxu29"
+license = "MIT"
+icon = "box-multiple"
+description = "Shows Umbriel scratchpads and their windows like the native taskbar; click to toggle or reveal."
+plugin_api = 54
+tags = ["umbriel", "bar", "indicator", "service"]
+
+[[plugin]]
+id = "samxu29/ccf-deadlines"
+name = "CCF Deadlines"
+version = "0.4.6"
+updated_at = 1795309991
+added_at = 1795309991
+author = "samxu29"
+license = "MIT"
+icon = "calendar-due"
+description = "Countdowns to upcoming CS conference deadlines from ccfddl (CCF / CORE / THCPL ranks), with starring and reminders."
+plugin_api = 43
+tags = ["bar", "panel", "launcher", "service", "countdown", "productivity"]
+
+[[plugin]]
+id = "0rz0rz0rz/umbriel-settings"
+name = "Umbriel Settings"
+version = "0.2.1"
+updated_at = 1795454781
+added_at = 1795454781
+author = "0rz0rz0rz"
+license = "MIT"
+icon = "settings"
+description = "Edit every Umbriel setting, rule and keybind, plus XDG user folders and default apps, with review and backups."
+plugin_api = 43
+tags = ["umbriel", "panel", "bar", "system", "utility"]
+
+[[plugin]]
+id = "omerfuyar/screen-control"
+name = "Screen Control"
+version = "1.6.3"
+updated_at = 1795569032
+added_at = 1795569032
+author = "omerfuyar"
+license = "MIT"
+icon = "sun"
+description = "Your screens in one place: brightness, extra dim, night light, caffeine, and the layout, modes, scale, VRR and HDR."
+plugin_api = 43
+tags = ["bar", "hyprland", "hardware", "system", "utility"]
+
+[[plugin]]
+id = "nofiltera1/ping-monitor"
+name = "Ping Monitor"
+version = "1.0.0"
+updated_at = 1795622729
+added_at = 1795622729
+author = "NoFilterA1"
+license = "MIT"
+icon = "server"
+description = "Ping LAN devices in a grid, with groups, drag reordering, per-device interval and sound, and latency."
+plugin_api = 43
+tags = ["bar", "panel", "service", "network"]
+
+[[plugin]]
+id = "nid25/sleep_timer"
+name = "Sleep Timer"
+version = "2.3.2"
+updated_at = 1795734987
+added_at = 1795734987
+author = "nid25"
+license = "MIT"
+icon = "moon"
+description = "Shut down the computer after a set time, from a bar dial, a draggable dial panel or a Control Center tile."
+plugin_api = 52
+tags = ["bar", "panel", "shortcut", "countdown", "system", "utility"]
+
+[[plugin]]
+id = "detluck/tuxedo-control-center"
+name = "TUXEDO Control Center"
+version = "0.1.0"
+updated_at = 1795735013
+added_at = 1795735013
+author = "detluck"
+license = "MIT"
+icon = "cpu"
+description = "Switch every TUXEDO Control Center power profile from a Noctalia panel."
+plugin_api = 42
+tags = ["bar", "panel", "hardware"]
+
+[[plugin]]
+id = "jonfriesen/caffeinate-plus"
+name = "Caffeinate Plus"
+version = "0.1.3"
+updated_at = 1795735632
+added_at = 1795735632
+author = "jonfriesen"
+license = "MIT"
+icon = "coffee"
+description = "Caffeine with timed presets, a countdown, auto-off on screen lock, and an optional lid-close inhibit."
+plugin_api = 43
+tags = ["bar", "indicator", "productivity", "service", "shortcut", "system", "utility"]
+
+[[plugin]]
+id = "henriksvensson/beszel-desktop"
+name = "Beszel Desktop"
+version = "0.4.0"
+updated_at = 1795786088
+added_at = 1795786088
+author = "henriksvensson"
+license = "MIT"
+icon = "cpu-usage"
+description = "Monitor remote hosts live from a Beszel hub."
+plugin_api = 48
+tags = ["bar", "panel", "service", "system", "indicator"]
+
+[[plugin]]
+id = "h465855hgg/cursor-effects"
+name = "Cursor Effects"
+version = "0.1.2"
+updated_at = 1795786058
+added_at = 1795786058
+author = "h465855hgg"
+license = "MIT"
+icon = "pointer"
+description = "Switch Umbriel cursor themes and cursor shader effects."
+plugin_api = 56
+tags = ["bar", "panel", "theming", "utility", "umbriel"]
+
+[[plugin]]
+id = "faminec/monkeytype-activity"
+name = "MonkeyType Activity"
+version = "1.0.0"
+updated_at = 1795786927
+added_at = 1795786927
+author = "Faminec"
+license = "MIT"
+icon = "keyboard"
+description = "A native MonkeyType practice calendar for your Noctalia bar."
+plugin_api = 43
+tags = ["bar", "panel", "service", "productivity", "utility", "network"]
+
+[[plugin]]
+id = "alitura/desktop-lyrics"
+name = "Desktop Lyrics"
+version = "1.2.2"
+updated_at = 1795787067
+added_at = 1795787067
+author = "alitura"
+license = "MIT"
+icon = "music"
+description = "Timed lyrics on the desktop, in the bar and in a panel, from .lrc or LRCLIB, placed in the wallpaper's empty areas."
+plugin_api = 51
+tags = ["music", "media", "desktop", "bar", "panel", "service", "shortcut"]
+
+[[plugin]]
+id = "omerfuyar/resurrect"
+name = "Resurrect"
+version = "2.11.3"
+updated_at = 1795787044
+added_at = 1795787044
+author = "omerfuyar"
+license = "MIT"
+icon = "lifebuoy"
+description = "Save your packages, dotfiles, services and Noctalia settings to git, share them between devices, restore them."
+plugin_api = 43
+tags = ["bar", "system", "utility"]
